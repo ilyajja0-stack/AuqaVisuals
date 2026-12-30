@@ -1,0 +1,6 @@
+Сборка на компьютере (нужен JDK, версия из .github/workflows/build.yml):
+  Windows: gradlew.bat build     Linux/macOS: ./gradlew build
+Или через GitHub: залей все файлы (и папку .github) в репозиторий, открой Actions, скачай Artifacts.
+Бери build/libs/aqua-visuals-1.0.0.jar (не -sources).
+Установка: Fabric Loader для 1.21.11 + Fabric API, оба .jar в папку mods. Меню: Right Shift.
+Проект здесь не компилировался и не тестировался.
